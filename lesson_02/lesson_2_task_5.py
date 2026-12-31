@@ -10,5 +10,4 @@ def month_to_season(month):
     raise ValueError("Номер месяца должен быть от 1 до 12")
 
 
-if __name__ == "__main__":
-    print(month_to_season(2))
+print(month_to_season(2))

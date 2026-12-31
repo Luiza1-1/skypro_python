@@ -10,5 +10,4 @@ def fizz_buzz(n):
             print(number)
 
 
-if __name__ == "__main__":
-    fizz_buzz(17)
+fizz_buzz(17)
